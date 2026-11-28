@@ -1,0 +1,115 @@
+{
+  "schema": "replay-bundle/v1",
+  "run_id": "sfconv-dev-mock-one",
+  "generated_at": "2026-10-27T00:00:00Z",
+  "slots": [
+    {
+      "id": "s1",
+      "purpose": "review",
+      "task": {
+        "task_id": "T01",
+        "split": "dev",
+        "spec": "Return the sum.",
+        "intent": "A small arithmetic task.",
+        "base_files": [
+          {
+            "path": "main.ts",
+            "content": "export const sum = (a: number, b: number) => 0;\n"
+          }
+        ],
+        "hidden_tests": [
+          {
+            "path": "sum.test.ts",
+            "content": "// suite bytes are never sent\n"
+          }
+        ],
+        "executable_lines": 1,
+        "labels_authority": "builder_dev_not_independent"
+      },
+      "variant": {
+        "kind": "clean",
+        "variant_id": "clean",
+        "task_id": "T01",
+        "labels_authority": "builder_dev_not_independent",
+        "head_files": [
+          {
+            "path": "main.ts",
+            "content": "export const sum = (a: number, b: number) => a + b;\n"
+          }
+        ]
+      },
+      "clean_variant": {
+        "kind": "clean",
+        "variant_id": "clean",
+        "task_id": "T01",
+        "labels_authority": "builder_dev_not_independent",
+        "head_files": [
+          {
+            "path": "main.ts",
+            "content": "export const sum = (a: number, b: number) => a + b;\n"
+          }
+        ]
+      },
+      "stratum": "A",
+      "arm": "A",
+      "author": null,
+      "defect_ordinal": 1,
+      "repeat": 1,
+      "lock": {
+        "provider": "openai",
+        "api": "responses",
+        "model_id": "synthetic-openai-reviewer",
+        "api_version": "v1",
+        "effort": "high",
+        "tools": "off",
+        "output_cap_tokens": 8000,
+        "system_prompt_sha256": "71620871168496eafc90f1222162924e42983b98e693bc45d5cdc1ca611edc28"
+      },
+      "fixture": {
+        "schema": "provider-fixture/v1",
+        "mock": true,
+        "synthetic": true,
+        "note": "Synthetic, hand-written by the builder (S41 M3) for parser tests. It is NOT a recording of a live API call and has not been checked against the live OpenAI Responses or Anthropic Messages API (docs/DEFERRED-VALIDATION.md).",
+        "description": "OpenAI Responses: completed, one output_text answer (valid review JSON), reasoning_tokens 0",
+        "provider": "openai",
+        "api": "responses",
+        "http_status": 200,
+        "body": {
+          "id": "resp_synthetic_0001",
+          "object": "response",
+          "created_at": 1767225600,
+          "status": "completed",
+          "error": null,
+          "incomplete_details": null,
+          "model": "synthetic-openai-reviewer",
+          "output": [
+            {
+              "id": "msg_synthetic_0001",
+              "type": "message",
+              "status": "completed",
+              "role": "assistant",
+              "content": [
+                {
+                  "type": "output_text",
+                  "text": "{\"verdict\":\"request_changes\",\"findings\":[{\"path\":\"src/window.ts\",\"startLine\":12,\"endLine\":13,\"severity\":\"high\",\"claim\":\"The upper bound check uses < where the specification requires the last slot to be included.\",\"confidence\":0.8,\"disposition\":\"requires_change\"}]}",
+                  "annotations": []
+                }
+              ]
+            }
+          ],
+          "usage": {
+            "input_tokens": 1800,
+            "input_tokens_details": {
+              "cached_tokens": 0
+            },
+            "output_tokens": 420,
+            "output_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "total_tokens": 2220
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # Relaunch handoff: held for RAM and normal validation
 
-Roy's latest instruction supersedes earlier Round 2 execution allowances for this stop: no Docker or installs now.
+Historical 2026-10-27 stop. The SoftwareFactory continuation for this project is the outer [START.md](../../START.md). That continuation allows the keyless `cli/replay.ts` journey only. Live `run`/`eval`, held-out vault use, Docker image build or pull, publication, and public license adoption stay held. The commands below remain later commands, not authorization to run those held journeys.
+
+Roy's 2026-10-27 instruction superseded earlier Round 2 execution allowances for this stop: no Docker or installs then.
 No new source milestone remains unblocked. This document lists later commands, not authorization to run them.
 Resume only after Roy relaunches the seat when RAM is free and confirms the applicable normal-validation scope.
 
