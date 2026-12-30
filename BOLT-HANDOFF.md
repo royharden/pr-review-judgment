@@ -3,7 +3,7 @@
 Status: **construction with bounded local validation; NOT MEASURED**. See docs/DEFERRED-VALIDATION.md for actual results.
 
 The import root is this inner repository. It contains a React 18 / TypeScript / Vite static viewer and a separate offline Node CLI.
-No import, publish, deploy or remote creation is authorized in the current construction run.
+The source repository is public. Further imports, deployments and publication of study results require separate authorization.
 
 ## Target and inventory
 
@@ -32,7 +32,7 @@ and assets for any private companion, hidden test or held-out import. No browser
 
 ## Owner steps and future preparation prompt
 
-Roy must separately authorize later import/publication; Round 2 already authorizes bounded local validation. Held-out author appointment, admission, model lock, dated prices,
+Roy must separately authorize later import or publication of study results; Round 2 already authorizes bounded local validation. Held-out author appointment, admission, model lock, dated prices,
 stage budget allocations, and actual provider access remain separate gates; importing the static viewer resolves none of them.
 
 After authorization, give Bolt this inspection/preparation prompt:
@@ -41,6 +41,6 @@ After authorization, give Bolt this inspection/preparation prompt:
 > Use the committed lockfile with install scripts disabled when installation is authorized; report actual build/type/lint/test
 > results. Preserve MOCK / NOT MEASURED labels and public-only browser inputs. Keep offline CLI, Docker witnesses and provider secrets
 > outside browser execution. Identify concrete import gaps before changing source. Do not provision a backend, import sealed data,
-> call providers, publish or deploy without a separate owner instruction.
+> call providers, publish study results or deploy without a separate owner instruction.
 
 Missing access and pins: [ACTIVATION-PLACEHOLDERS.md](docs/ACTIVATION-PLACEHOLDERS.md). No secret belongs in the static viewer.

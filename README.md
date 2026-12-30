@@ -61,16 +61,16 @@ zero until separately decided. Preparation calls, keys, accounts and live calls 
 Worst-case planned reservations exceed the ceiling; an authorized run must stop partial rather than overspend.
 
 The external owner decisions remain in the outer shell’s `ROY-DECISIONS-REQUEST.md`: model/account access,
-non-builder appointments and real independence, sandbox qualification, provider access and publication. R5/R6/R8 and bounded local validation are already decided in the delegated answers.
+non-builder appointments and real independence, sandbox qualification, provider access and publication of study results. R5/R6/R8 and bounded local validation are already decided in the delegated answers.
 Missing access/pins are listed in [ACTIVATION-PLACEHOLDERS.md](docs/ACTIVATION-PLACEHOLDERS.md).
 No held-out labels may be released before freeze and a separate Roy grant. Never put provider secrets in browser variables.
 
 ## Bolt and reuse
 
 The MVP has no database or hosted backend. [BOLT-HANDOFF.md](BOLT-HANDOFF.md) describes the future inspection/import
-boundary and external offline requirements; no import, remote, publication or deployment has occurred.
+boundary and external offline requirements. The source repository is public; no hosted deployment is established by this snapshot.
 [LIMITATIONS.md](docs/LIMITATIONS.md) covers statistical, independence, billing and execution limits.
 Jev is not integrated: this preregistered experiment needs fixed reviewer contracts, rather than an additional judging model.
 Reuse provenance is in [VENDORED.md](VENDORED.md); local implementations are not claimed as verified upstream code.
 
-Public license adoption remains pending Roy; keep this repository private.
+The source repository is public; public license adoption remains pending Roy.
